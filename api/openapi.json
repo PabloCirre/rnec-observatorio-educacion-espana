@@ -1,0 +1,290 @@
+{
+    "openapi": "3.1.0",
+    "info": {
+        "title": "RNEC.es · Red Nacional de Estudios y Cursos Open Data & RUCT/BOE API",
+        "version": "2027.1.0",
+        "description": "API pública de lectura y catálogo de Datos Abiertos (RISP / CC BY 4.0) del sistema educativo español: censo oficial RUCT (universidades, grados, másteres habilitantes y doctorados), notas de corte PAU y FP en las 17 CCAA, inserción salarial SIIU, umbrales BOE de la Beca General MEC y alertas normativas diarias del BOE.",
+        "contact": {
+            "name": "Pablo Cirre Gómez · Dirección Académica RNEC.es",
+            "url": "https://rnec.es/pablo-cirre-gomez/"
+        },
+        "license": {
+            "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+    },
+    "servers": [
+        {
+            "url": "https://rnec.es",
+            "description": "Servidor Canónico RNEC.es"
+        }
+    ],
+    "paths": {
+        "/wp-json/rnec/v1/census": {
+            "get": {
+                "operationId": "queryOfficialRuctCensus",
+                "summary": "Consulta en < 20 ms el censo SQLite oficial de grados, másteres y doctorados RUCT",
+                "parameters": [
+                    {
+                        "name": "q",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "string"
+                        },
+                        "description": "Código RUCT de 7 dígitos o texto de titulación/universidad"
+                    },
+                    {
+                        "name": "level",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "string",
+                            "enum": [
+                                "",
+                                "G",
+                                "M",
+                                "D"
+                            ]
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Resultados oficiales del censo RUCT"
+                    }
+                }
+            }
+        },
+        "/wp-json/rnec/v1/ruct": {
+            "get": {
+                "operationId": "verifyRuctTitleCode",
+                "summary": "Verifica un código oficial RUCT (estado ACTIVA o EXTINGUIDA, universidad y nivel MECES)",
+                "parameters": [
+                    {
+                        "name": "q",
+                        "in": "query",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Ficha de verificación oficial RUCT"
+                    }
+                }
+            }
+        },
+        "/wp-json/rnec/v1/notas-corte": {
+            "get": {
+                "operationId": "getRegionalCutoffsAndPrices",
+                "summary": "Obtiene notas de corte PAU/FP y precios públicos ECTS de los 17 Distritos Únicos",
+                "responses": {
+                    "200": {
+                        "description": "Matriz regionalizada de notas de corte y tasas ECTS"
+                    }
+                }
+            }
+        },
+        "/wp-json/rnec/v1/becas": {
+            "get": {
+                "operationId": "getBecaMecThresholdsAndRegionalGrants",
+                "summary": "Umbrales BOE Beca General MEC (1 a 8 miembros) y becas autonómicas de las 17 CCAA",
+                "responses": {
+                    "200": {
+                        "description": "Umbrales oficiales BOE y mapa autonómico de becas"
+                    }
+                }
+            }
+        },
+        "/wp-json/rnec/v1/search-index": {
+            "get": {
+                "operationId": "getGlobalAutocompleteIndex",
+                "summary": "Índice comprimido global de universidades, grados, másteres, ciclos FP, centros online y herramientas",
+                "responses": {
+                    "200": {
+                        "description": "Array JSON de búsqueda instantánea"
+                    }
+                }
+            }
+        },
+        "/wp-json/wp/v2/rnec_boe_alert": {
+            "get": {
+                "operationId": "listOfficialBoeEducationAlerts",
+                "summary": "Últimas disposiciones educativas del BOE verificadas por el Radar Matinal 07:35 CET",
+                "responses": {
+                    "200": {
+                        "description": "Listado JSON de alertas BOE publicadas en /actualidad-boe/"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/?download=json": {
+            "get": {
+                "operationId": "downloadAllOpenDatasetsJson",
+                "summary": "Descarga el paquete completo de los 6 Datasets Abiertos de RNEC.es bajo licencia CC BY 4.0",
+                "responses": {
+                    "200": {
+                        "description": "Paquete JSON unificado RISP / CC BY 4.0"
+                    }
+                }
+            }
+        },
+        "/llms.txt": {
+            "get": {
+                "operationId": "getCompactLlmsIndex",
+                "summary": "Índice compacto (< 28 KB) siempre sincronizado para LLMs y motores RAG",
+                "responses": {
+                    "200": {
+                        "description": "Markdown estructurado conforme a llmstxt.org"
+                    }
+                }
+            }
+        },
+        "/llms-full.txt": {
+            "get": {
+                "operationId": "getFullLlmsAcademicCorpus",
+                "summary": "Corpus académico completo sincronizado en tiempo real",
+                "responses": {
+                    "200": {
+                        "description": "Markdown completo RNEC.es"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/universidades-precios-ects-ruct/?download=csv": {
+            "get": {
+                "operationId": "downloadCsv_universidades_precios_ects_ruct",
+                "summary": "CSV CC BY 4.0: 91 Universidades y Precios ECTS (RUCT)",
+                "responses": {
+                    "200": {
+                        "description": "Archivo CSV UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/universidades-precios-ects-ruct/?download=json": {
+            "get": {
+                "operationId": "downloadJson_universidades_precios_ects_ruct",
+                "summary": "JSON CC BY 4.0: 91 Universidades y Precios ECTS (RUCT)",
+                "responses": {
+                    "200": {
+                        "description": "Archivo JSON UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/notas-de-corte-pau-distritos/?download=csv": {
+            "get": {
+                "operationId": "downloadCsv_notas_de_corte_pau_distritos",
+                "summary": "CSV CC BY 4.0: Notas de Corte PAU en 17 Distritos",
+                "responses": {
+                    "200": {
+                        "description": "Archivo CSV UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/notas-de-corte-pau-distritos/?download=json": {
+            "get": {
+                "operationId": "downloadJson_notas_de_corte_pau_distritos",
+                "summary": "JSON CC BY 4.0: Notas de Corte PAU en 17 Distritos",
+                "responses": {
+                    "200": {
+                        "description": "Archivo JSON UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/insercion-salarial-siiu/?download=csv": {
+            "get": {
+                "operationId": "downloadCsv_insercion_salarial_siiu",
+                "summary": "CSV CC BY 4.0: Inserción Laboral y Salarios SIIU",
+                "responses": {
+                    "200": {
+                        "description": "Archivo CSV UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/insercion-salarial-siiu/?download=json": {
+            "get": {
+                "operationId": "downloadJson_insercion_salarial_siiu",
+                "summary": "JSON CC BY 4.0: Inserción Laboral y Salarios SIIU",
+                "responses": {
+                    "200": {
+                        "description": "Archivo JSON UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/becas-umbrales-boe-ccaa/?download=csv": {
+            "get": {
+                "operationId": "downloadCsv_becas_umbrales_boe_ccaa",
+                "summary": "CSV CC BY 4.0: Umbrales BOE Beca MEC y Becas CCAA",
+                "responses": {
+                    "200": {
+                        "description": "Archivo CSV UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/becas-umbrales-boe-ccaa/?download=json": {
+            "get": {
+                "operationId": "downloadJson_becas_umbrales_boe_ccaa",
+                "summary": "JSON CC BY 4.0: Umbrales BOE Beca MEC y Becas CCAA",
+                "responses": {
+                    "200": {
+                        "description": "Archivo JSON UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/ciclos-fp-convalidaciones-todofp/?download=csv": {
+            "get": {
+                "operationId": "downloadCsv_ciclos_fp_convalidaciones_todofp",
+                "summary": "CSV CC BY 4.0: Ciclos FP Oficial, Salarios y ECTS",
+                "responses": {
+                    "200": {
+                        "description": "Archivo CSV UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/ciclos-fp-convalidaciones-todofp/?download=json": {
+            "get": {
+                "operationId": "downloadJson_ciclos_fp_convalidaciones_todofp",
+                "summary": "JSON CC BY 4.0: Ciclos FP Oficial, Salarios y ECTS",
+                "responses": {
+                    "200": {
+                        "description": "Archivo JSON UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/retribuciones-docentes-ccaa/?download=csv": {
+            "get": {
+                "operationId": "downloadCsv_retribuciones_docentes_ccaa",
+                "summary": "CSV CC BY 4.0: Retribuciones Docentes A1/A2 y Tasas 17 CCAA",
+                "responses": {
+                    "200": {
+                        "description": "Archivo CSV UTF-8"
+                    }
+                }
+            }
+        },
+        "/datos-abiertos/retribuciones-docentes-ccaa/?download=json": {
+            "get": {
+                "operationId": "downloadJson_retribuciones_docentes_ccaa",
+                "summary": "JSON CC BY 4.0: Retribuciones Docentes A1/A2 y Tasas 17 CCAA",
+                "responses": {
+                    "200": {
+                        "description": "Archivo JSON UTF-8"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "code": "RNEC-DS-2027-04",
+    "slug": "becas-umbrales-boe-ccaa",
+    "name": "Umbrales Oficiales de Renta Familiar Beca General MEC (BOE 1–8 Miembros) y Mapa de Becas Autonómicas en las 17 CCAA (2026/2027)",
+    "description": "Tabla paramétrica oficial de los Umbrales 1, 2 y 3 de renta neta familiar computable (de 1 a 8 miembros) fijados por Real Decreto en el BOE para la Beca General MEC (1.700 € cuantía fija de renta, 2.700 € cuantía fija de residencia, beca básica de 300 € y excelencia), junto con las becas autonómicas complementarias.",
+    "source_authority": "Boletín Oficial del Estado (BOE · Real Decreto de Umbrales MEFPyD), BDNS y Boletines Oficiales de las 17 CCAA",
+    "canonical_url": "https://rnec.es/datos-abiertos/becas-umbrales-boe-ccaa/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "row_count": 8,
+    "records": [
+        {
+            "household_members": 1,
+            "umbral_1_max_eur": 8843,
+            "umbral_2_max_eur": 13898,
+            "umbral_3_max_eur": 14818,
+            "fija_renta_u1_eur": 1700,
+            "fija_residencia_u1_u2_eur": 2700,
+            "beca_basica_u3_eur": 300,
+            "excelencia_max_eur": 125,
+            "cliff_loss_plus_1_eur": -1700,
+            "source_url": "https://rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/"
+        },
+        {
+            "household_members": 2,
+            "umbral_1_max_eur": 13264,
+            "umbral_2_max_eur": 23724,
+            "umbral_3_max_eur": 25293,
+            "fija_renta_u1_eur": 1700,
+            "fija_residencia_u1_u2_eur": 2700,
+            "beca_basica_u3_eur": 300,
+            "excelencia_max_eur": 125,
+            "cliff_loss_plus_1_eur": -1700,
+            "source_url": "https://rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/"
+        },
+        {
+            "household_members": 3,
+            "umbral_1_max_eur": 17685,
+            "umbral_2_max_eur": 32201,
+            "umbral_3_max_eur": 34332,
+            "fija_renta_u1_eur": 1700,
+            "fija_residencia_u1_u2_eur": 2700,
+            "beca_basica_u3_eur": 300,
+            "excelencia_max_eur": 125,
+            "cliff_loss_plus_1_eur": -1700,
+            "source_url": "https://rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/"
+        },
+        {
+            "household_members": 4,
+            "umbral_1_max_eur": 22107,
+            "umbral_2_max_eur": 38242,
+            "umbral_3_max_eur": 40773,
+            "fija_renta_u1_eur": 1700,
+            "fija_residencia_u1_u2_eur": 2700,
+            "beca_basica_u3_eur": 300,
+            "excelencia_max_eur": 125,
+            "cliff_loss_plus_1_eur": -1700,
+            "source_url": "https://rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/"
+        },
+        {
+            "household_members": 5,
+            "umbral_1_max_eur": 25644,
+            "umbral_2_max_eur": 42743,
+            "umbral_3_max_eur": 45572,
+            "fija_renta_u1_eur": 1700,
+            "fija_residencia_u1_u2_eur": 2700,
+            "beca_basica_u3_eur": 300,
+            "excelencia_max_eur": 125,
+            "cliff_loss_plus_1_eur": -1700,
+            "source_url": "https://rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/"
+        },
+        {
+            "household_members": 6,
+            "umbral_1_max_eur": 29181,
+            "umbral_2_max_eur": 46142,
+            "umbral_3_max_eur": 49196,
+            "fija_renta_u1_eur": 1700,
+            "fija_residencia_u1_u2_eur": 2700,
+            "beca_basica_u3_eur": 300,
+            "excelencia_max_eur": 125,
+            "cliff_loss_plus_1_eur": -1700,
+            "source_url": "https://rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/"
+        },
+        {
+            "household_members": 7,
+            "umbral_1_max_eur": 32718,
+            "umbral_2_max_eur": 49503,
+            "umbral_3_max_eur": 52780,
+            "fija_renta_u1_eur": 1700,
+            "fija_residencia_u1_u2_eur": 2700,
+            "beca_basica_u3_eur": 300,
+            "excelencia_max_eur": 125,
+            "cliff_loss_plus_1_eur": -1700,
+            "source_url": "https://rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/"
+        },
+        {
+            "household_members": 8,
+            "umbral_1_max_eur": 36255,
+            "umbral_2_max_eur": 52850,
+            "umbral_3_max_eur": 56348,
+            "fija_renta_u1_eur": 1700,
+            "fija_residencia_u1_u2_eur": 2700,
+            "beca_basica_u3_eur": 300,
+            "excelencia_max_eur": 125,
+            "cliff_loss_plus_1_eur": -1700,
+            "source_url": "https://rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/"
+        }
+    ]
+}

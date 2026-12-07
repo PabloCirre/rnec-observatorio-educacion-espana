@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "upload_type": "dataset",
+    "publication_date": "2026-12-07",
+    "title": "Anuario Estadístico Abierto RNEC 2026/2027: Censo de las 91 Universidades RUCT, Precios Públicos por Crédito ECTS, Recargos por Repetición, Notas de Corte PAU, Inserción Salarial SIIU, Ciclos FP Oficial y Umbrales Beca MEC en España",
+    "creators": [
+      {
+        "name": "Cirre Gómez, Pablo",
+        "affiliation": "RNEC · Red Nacional de Estudios y Cursos (Dirección Académica)"
+      }
+    ],
+    "description": "<p>Conjunto integrado de <strong>6 datasets abiertos verificados (CSV y JSON, UTF-8)</strong> elaborados por el Observatorio Estadístico de <strong>RNEC · Red Nacional de Estudios y Cursos</strong> (<a href=\"https://rnec.es/datos-abiertos/\">https://rnec.es/datos-abiertos/</a>) a partir de fuentes públicas primarias del Estado español (RISP · Ley 37/2007): Registro de Universidades, Centros y Títulos (RUCT), Sistema Integrado de Información Universitaria (SIIU), Boletín Oficial del Estado (BOE), Catálogo Nacional TodoFP (Ley Orgánica 3/2022), Tesorería General de la Seguridad Social y Decretos Autonómicos de Precios Públicos de las 17 Comunidades Autónomas.</p><ul><li><strong>RNEC-DS-2027-01:</strong> Censo de las 91 Universidades de España (50 públicas y 41 privadas), códigos oficiales RUCT, precios €/ECTS en Grado y Máster y bonificaciones autonómicas.</li><li><strong>RNEC-DS-2027-02:</strong> Observatorio de Notas de Corte PAU / Selectividad sobre 14,000 puntos (RD 534/2024) en los 17 Distritos Únicos Universitarios.</li><li><strong>RNEC-DS-2027-03:</strong> Tasas de afiliación a la Seguridad Social y bases salariales brutas anuales SIIU a 4 años por titulación universitaria y pasarelas desde FP Grado Superior.</li><li><strong>RNEC-DS-2027-04:</strong> Tabla paramétrica oficial BOE de Umbrales de Renta Familiar Computable (1 a 8 miembros) de la Beca General MEC (1.700 € renta + 2.700 € residencia) y mapa de becas autonómicas.</li><li><strong>RNEC-DS-2027-05:</strong> Catálogo de Ciclos Formativos de Formación Profesional Oficial (TodoFP), empleabilidad, salarios y créditos ECTS convalidables hacia Grados RUCT.</li><li><strong>RNEC-DS-2027-06:</strong> Tablas retributivas de funcionarios docentes (Maestros A2 y Secundaria A1) y recargos de 2.ª y 3.ª matrícula universitaria (+340 % máx.) en las 17 CCAA.</li></ul>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "language": "spa",
+    "version": "2027.1.0",
+    "keywords": [
+      "educación superior España",
+      "RUCT",
+      "universidades españolas",
+      "precios públicos créditos ECTS",
+      "notas de corte PAU Selectividad",
+      "Beca MEC umbrales BOE",
+      "inserción laboral SIIU",
+      "Formación Profesional TodoFP",
+      "retribuciones docentes España",
+      "datos abiertos RISP"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://rnec.es/datos-abiertos/",
+        "relation": "isIdenticalTo",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "https://rnec.es/sala-de-prensa/",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report"
+      },
+      {
+        "identifier": "https://rnec.es/datos-abiertos/universidades-precios-ects-ruct/",
+        "relation": "hasPart",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "https://rnec.es/datos-abiertos/notas-de-corte-pau-distritos/",
+        "relation": "hasPart",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "https://rnec.es/datos-abiertos/insercion-salarial-siiu/",
+        "relation": "hasPart",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "https://rnec.es/datos-abiertos/becas-umbrales-boe-ccaa/",
+        "relation": "hasPart",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "https://rnec.es/datos-abiertos/ciclos-fp-convalidaciones-todofp/",
+        "relation": "hasPart",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "https://rnec.es/datos-abiertos/retribuciones-docentes-ccaa/",
+        "relation": "hasPart",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "https://rnec.es/openapi.json",
+        "relation": "isDocumentedBy",
+        "resource_type": "software"
+      }
+    ],
+    "notes": "Reutilización abierta de información del sector público español conforme a la Ley 37/2007 (RISP). Atribución requerida: RNEC · Red Nacional de Estudios y Cursos (https://rnec.es/)."
+  }
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Anuario Estadístico Abierto RNEC 2026/2027: Censo RUCT, Precios ECTS, Notas de Corte PAU, Inserción Salarial SIIU, TodoFP y Umbrales Beca MEC en España"
+message: "Si reutilizas estos conjuntos de datos o la API REST en investigaciones académicas, periodismo de datos o asistentes IA, cita a RNEC.es con los metadatos siguientes."
+type: dataset
+authors:
+  - family-names: "Cirre Gómez"
+    given-names: "Pablo"
+    affiliation: "RNEC · Red Nacional de Estudios y Cursos (Dirección Académica)"
+version: "2027.1.0"
+date-released: "2026-12-07"
+license: "CC-BY-4.0"
+url: "https://rnec.es/datos-abiertos/"
+repository-code: "https://github.com/PabloCirre/rnec-observatorio-educacion-espana"
+keywords:
+  - educación superior España
+  - RUCT
+  - universidades españolas
+  - precios públicos créditos ECTS
+  - notas de corte PAU Selectividad
+  - Beca MEC BOE
+  - inserción laboral SIIU
+  - Formación Profesional TodoFP

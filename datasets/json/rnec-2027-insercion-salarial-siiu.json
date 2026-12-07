@@ -1,0 +1,682 @@
+{
+    "code": "RNEC-DS-2027-03",
+    "slug": "insercion-salarial-siiu",
+    "name": "Inserción Laboral, Afiliación a la Seguridad Social y Base Salarial SIIU a 4 Años por Carrera Universitaria en España (2026/2027)",
+    "description": "Indicadores longitudinales verificados de empleabilidad universitaria cruzando el Sistema Integrado de Información Universitaria (SIIU) y la Tesorería General de la Seguridad Social: tasa de afiliación a los 4 años de egresar, base media de cotización bruta anual, rama académica y pasarela desde FP Superior.",
+    "source_authority": "Ministerio de Ciencia, Innovación y Universidades (SIIU) y Tesorería General de la Seguridad Social (TGSS)",
+    "canonical_url": "https://rnec.es/datos-abiertos/insercion-salarial-siiu/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "row_count": 67,
+    "records": [
+        {
+            "career_slug": "medicina",
+            "career_name": "Medicina",
+            "branch": "Salud",
+            "pau_cutoff_range": "12,650 – 13,450 / 14",
+            "siiu_affiliation_4yr_pct": "94,2 % afiliación SS (MIR / Sistema Nacional de Salud)",
+            "siiu_avg_gross_salary_eur": "38.400 € – 46.500 €/año bruto (4 años post-grado)",
+            "fp_superior_bridge": "CFGS Laboratorio Clínico y Biomédico, Anatomía Patológica, Imagen para el Diagnóstico o Higiene Bucodental",
+            "rnec_url": "https://rnec.es/grado/medicina/"
+        },
+        {
+            "career_slug": "enfermeria",
+            "career_name": "Enfermería",
+            "branch": "Salud",
+            "pau_cutoff_range": "10,450 – 12,780 / 14",
+            "siiu_affiliation_4yr_pct": "89,6 % afiliación a la Seguridad Social",
+            "siiu_avg_gross_salary_eur": "31.200 € – 35.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Higiene Bucodental, Imagen para el Diagnóstico, Laboratorio Clínico, Radioterapia o Dietética (convalidan 30–42 ECTS)",
+            "rnec_url": "https://rnec.es/grado/enfermeria/"
+        },
+        {
+            "career_slug": "fisioterapia",
+            "career_name": "Fisioterapia",
+            "branch": "Salud",
+            "pau_cutoff_range": "9,850 – 12,350 / 14",
+            "siiu_affiliation_4yr_pct": "83,4 % afiliación (clínicas privadas, mutuas y SAS/SERMAS)",
+            "siiu_avg_gross_salary_eur": "24.600 € – 29.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Acondicionamiento Físico (TSAF), Imagen para el Diagnóstico o Prótesis Dentales",
+            "rnec_url": "https://rnec.es/grado/fisioterapia/"
+        },
+        {
+            "career_slug": "odontologia",
+            "career_name": "Odontología",
+            "branch": "Salud",
+            "pau_cutoff_range": "12,300 – 13,180 / 14",
+            "siiu_affiliation_4yr_pct": "88,9 % afiliación / autónomos colegiados",
+            "siiu_avg_gross_salary_eur": "34.500 € – 44.000 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Prótesis Dentales y CFGS Higiene Bucodental (convalidación directa de 36 a 66 ECTS en públicas y privadas)",
+            "rnec_url": "https://rnec.es/grado/odontologia/"
+        },
+        {
+            "career_slug": "farmacia",
+            "career_name": "Farmacia",
+            "branch": "Salud",
+            "pau_cutoff_range": "9,600 – 11,950 / 14",
+            "siiu_affiliation_4yr_pct": "88,1 % afiliación (oficina de farmacia, industria farma y FIR)",
+            "siiu_avg_gross_salary_eur": "30.400 € – 36.200 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Laboratorio Clínico y Biomédico o Fabricación de Productos Farmacéuticos y Biotecnológicos",
+            "rnec_url": "https://rnec.es/grado/farmacia/"
+        },
+        {
+            "career_slug": "veterinaria",
+            "career_name": "Veterinaria",
+            "branch": "Salud",
+            "pau_cutoff_range": "11,250 – 12,480 / 14",
+            "siiu_affiliation_4yr_pct": "81,5 % afiliación (clínica, salud pública y agroalimentaria)",
+            "siiu_avg_gross_salary_eur": "25.400 € – 30.900 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Laboratorio Clínico y Biomédico o Ganadería y Asistencia en Sanidad Animal",
+            "rnec_url": "https://rnec.es/grado/veterinaria/"
+        },
+        {
+            "career_slug": "psicologia",
+            "career_name": "Psicología",
+            "branch": "Salud",
+            "pau_cutoff_range": "8,900 – 11,650 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "76,8 % afiliación (clínica sanitaria, RRHH y orientación)",
+            "siiu_avg_gross_salary_eur": "24.200 € – 29.400 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Integración Social, Educación Infantil o Documentación y Administración Sanitarias",
+            "rnec_url": "https://rnec.es/grado/psicologia/"
+        },
+        {
+            "career_slug": "logopedia",
+            "career_name": "Logopedia",
+            "branch": "Salud",
+            "pau_cutoff_range": "7,450 – 10,680 / 14",
+            "siiu_affiliation_4yr_pct": "81,2 % afiliación (atención temprana, hospitales, centros educativos y gabinetes)",
+            "siiu_avg_gross_salary_eur": "23.400 € – 28.900 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Audiología Protésica, Integración Social, Mediación Comunicativa o Educación Infantil (convalidan 30–54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/logopedia/"
+        },
+        {
+            "career_slug": "terapia-ocupacional",
+            "career_name": "Terapia Ocupacional",
+            "branch": "Salud",
+            "pau_cutoff_range": "7,800 – 10,950 / 14",
+            "siiu_affiliation_4yr_pct": "84,6 % afiliación (neurorrehabilitación, geriatría, salud mental y SNS)",
+            "siiu_avg_gross_salary_eur": "24.100 € – 29.500 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Integración Social, Ortoprótesis y Productos de Apoyo o Imagen para el Diagnóstico (convalidan 30–48 ECTS)",
+            "rnec_url": "https://rnec.es/grado/terapia-ocupacional/"
+        },
+        {
+            "career_slug": "podologia",
+            "career_name": "Podología",
+            "branch": "Salud",
+            "pau_cutoff_range": "8,150 – 11,240 / 14",
+            "siiu_affiliation_4yr_pct": "85,8 % afiliación / titularidad de clínica podológica",
+            "siiu_avg_gross_salary_eur": "25.600 € – 33.400 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Ortoprótesis y Productos de Apoyo, Laboratorio Clínico o Imagen para el Diagnóstico",
+            "rnec_url": "https://rnec.es/grado/podologia/"
+        },
+        {
+            "career_slug": "optica-y-optometria",
+            "career_name": "Óptica y Optometría",
+            "branch": "Salud",
+            "pau_cutoff_range": "7,200 – 10,850 / 14",
+            "siiu_affiliation_4yr_pct": "91,4 % afiliación (pleno empleo técnico en establecimientos sanitarios de óptica y clínicas oftalmológicas)",
+            "siiu_avg_gross_salary_eur": "26.800 € – 33.900 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Audiología Protésica, Imagen para el Diagnóstico o Laboratorio Clínico",
+            "rnec_url": "https://rnec.es/grado/optica-y-optometria/"
+        },
+        {
+            "career_slug": "biomedicina-ingenieria-biomedica",
+            "career_name": "Biomedicina e Ingeniería Biomédica",
+            "branch": "Salud",
+            "pau_cutoff_range": "12,100 – 13,250 / 14",
+            "siiu_affiliation_4yr_pct": "86,7 % afiliación (I+D farma, tecnología médica, hospitales y datos clínicos)",
+            "siiu_avg_gross_salary_eur": "31.500 € – 38.900 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Laboratorio Clínico y Biomédico, Anatomía Patológica o Electromedicina Clínica",
+            "rnec_url": "https://rnec.es/grado/biomedicina-ingenieria-biomedica/"
+        },
+        {
+            "career_slug": "nutricion-dietetica",
+            "career_name": "Nutrición Humana y Dietética",
+            "branch": "Salud",
+            "pau_cutoff_range": "8,600 – 11,400 / 14",
+            "siiu_affiliation_4yr_pct": "75,2 % afiliación / consulta propia",
+            "siiu_avg_gross_salary_eur": "22.800 € – 27.500 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Dietética (convalida entre 36 y 60 ECTS en universidades públicas y privadas)",
+            "rnec_url": "https://rnec.es/grado/nutricion-dietetica/"
+        },
+        {
+            "career_slug": "ciencias-deporte-cafyd",
+            "career_name": "Ciencias de la Actividad Física y del Deporte (CAFYD)",
+            "branch": "Salud",
+            "pau_cutoff_range": "8,500 – 11,850 / 14 (+ Pruebas Físicas)",
+            "siiu_affiliation_4yr_pct": "79,4 % afiliación (docencia EF, preparación física, readaptación y gestión deportiva)",
+            "siiu_avg_gross_salary_eur": "23.900 € – 30.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Enseñanza y Animación Sociodeportiva (TSEAS) y CFGS Acondicionamiento Físico (TSAF) — convalidan 36 a 60 ECTS",
+            "rnec_url": "https://rnec.es/grado/ciencias-deporte-cafyd/"
+        },
+        {
+            "career_slug": "derecho",
+            "career_name": "Derecho",
+            "branch": "Sociales",
+            "pau_cutoff_range": "6,500 – 11,400 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "78,5 % afiliación + Oposiciones A1/A2 (Judicatura, Abogacía del Estado, Inspección)",
+            "siiu_avg_gross_salary_eur": "27.900 € – 35.600 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Administración y Finanzas o Asistencia a la Dirección (convalida de 30 a 48 ECTS)",
+            "rnec_url": "https://rnec.es/grado/derecho/"
+        },
+        {
+            "career_slug": "criminologia",
+            "career_name": "Criminología",
+            "branch": "Sociales",
+            "pau_cutoff_range": "7,200 – 10,850 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "72,4 % afiliación + Fuerzas y Cuerpos de Seguridad / Instituciones Penitenciarias",
+            "siiu_avg_gross_salary_eur": "23.800 € – 31.200 €/año bruto (SIIU / Escala Ejecutiva)",
+            "fp_superior_bridge": "CFGS Integración Social, Anatomía Patológica o Administración y Finanzas",
+            "rnec_url": "https://rnec.es/grado/criminologia/"
+        },
+        {
+            "career_slug": "ade",
+            "career_name": "Administración y Dirección de Empresas (ADE)",
+            "branch": "Sociales",
+            "pau_cutoff_range": "5,800 – 11,600 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "84,6 % afiliación a la Seguridad Social",
+            "siiu_avg_gross_salary_eur": "28.500 € – 35.400 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Administración y Finanzas, Comercio Internacional o Marketing y Publicidad (convalidan 42 a 66 ECTS)",
+            "rnec_url": "https://rnec.es/grado/ade/"
+        },
+        {
+            "career_slug": "economia",
+            "career_name": "Economía",
+            "branch": "Sociales",
+            "pau_cutoff_range": "6,400 – 12,150 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "84,3 % afiliación (banca central, consultoría estratégica, análisis cuantitativo y Hacienda)",
+            "siiu_avg_gross_salary_eur": "29.800 € – 37.600 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Administración y Finanzas o Comercio Internacional (convalida de 36 a 54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/economia/"
+        },
+        {
+            "career_slug": "finanzas-y-contabilidad",
+            "career_name": "Finanzas y Contabilidad",
+            "branch": "Sociales",
+            "pau_cutoff_range": "5,600 – 10,950 / 14",
+            "siiu_affiliation_4yr_pct": "85,4 % afiliación (auditoría Big Four, banca privada, tesorería y dirección financiera)",
+            "siiu_avg_gross_salary_eur": "28.600 € – 36.200 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Administración y Finanzas (convalidación máxima de 48 a 66 ECTS directos)",
+            "rnec_url": "https://rnec.es/grado/finanzas-y-contabilidad/"
+        },
+        {
+            "career_slug": "negocios-internacionales",
+            "career_name": "Negocios Internacionales y Comercio Exterior",
+            "branch": "Sociales",
+            "pau_cutoff_range": "7,800 – 12,450 / 14",
+            "siiu_affiliation_4yr_pct": "86,1 % afiliación (multinacionales, comercio exterior, logística global y Business Analytics)",
+            "siiu_avg_gross_salary_eur": "29.400 € – 37.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Comercio Internacional y CFGS Transporte y Logística (convalidan de 42 a 66 ECTS)",
+            "rnec_url": "https://rnec.es/grado/negocios-internacionales/"
+        },
+        {
+            "career_slug": "trabajo-social",
+            "career_name": "Trabajo Social",
+            "branch": "Sociales",
+            "pau_cutoff_range": "5,500 – 9,650 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "79,2 % afiliación (servicios sociales municipales, hospitales SNS, dependencia, justicia y tercer sector)",
+            "siiu_avg_gross_salary_eur": "24.400 € – 31.500 €/año bruto (SIIU / Subgrupo A2 Función Pública)",
+            "fp_superior_bridge": "CFGS Integración Social, Promoción de Igualdad de Género o Animación Sociocultural (convalidan 36 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/trabajo-social/"
+        },
+        {
+            "career_slug": "sociologia",
+            "career_name": "Sociología y Antropología Social",
+            "branch": "Sociales",
+            "pau_cutoff_range": "5,000 – 9,450 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "75,8 % afiliación (investigación de mercados, demoscopia, análisis de datos sociales, UX Research y AAPP)",
+            "siiu_avg_gross_salary_eur": "24.900 € – 31.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Integración Social o Marketing y Publicidad",
+            "rnec_url": "https://rnec.es/grado/sociologia/"
+        },
+        {
+            "career_slug": "relaciones-internacionales",
+            "career_name": "Relaciones Internacionales",
+            "branch": "Sociales",
+            "pau_cutoff_range": "9,400 – 12,850 / 14",
+            "siiu_affiliation_4yr_pct": "79,8 % afiliación (organismos internacionales, comercio exterior, consultoría y diplomacia)",
+            "siiu_avg_gross_salary_eur": "27.400 € – 34.500 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Comercio Internacional o Asistencia a la Dirección",
+            "rnec_url": "https://rnec.es/grado/relaciones-internacionales/"
+        },
+        {
+            "career_slug": "marketing",
+            "career_name": "Marketing e Investigación de Mercados",
+            "branch": "Sociales",
+            "pau_cutoff_range": "7,100 – 11,200 / 14",
+            "siiu_affiliation_4yr_pct": "82,3 % afiliación (marketing digital, e-commerce, producto y analítica)",
+            "siiu_avg_gross_salary_eur": "26.100 € – 32.400 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Marketing y Publicidad o Gestión de Ventas y Espacios Comerciales (convalida hasta 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/marketing/"
+        },
+        {
+            "career_slug": "publicidad-relaciones-publicas",
+            "career_name": "Publicidad y Relaciones Públicas",
+            "branch": "Sociales",
+            "pau_cutoff_range": "7,300 – 11,450 / 14",
+            "siiu_affiliation_4yr_pct": "80,6 % afiliación (agencias de medios, dirección creativa, comunicación corporativa y branding)",
+            "siiu_avg_gross_salary_eur": "24.800 € – 31.200 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Marketing y Publicidad o Realización de Proyectos Audiovisuales (convalidan 36 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/publicidad-relaciones-publicas/"
+        },
+        {
+            "career_slug": "turismo",
+            "career_name": "Turismo y Dirección Hotelera",
+            "branch": "Sociales",
+            "pau_cutoff_range": "5,000 – 8,400 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "81,2 % afiliación (dirección hotelera, revenue management y turoperación)",
+            "siiu_avg_gross_salary_eur": "23.400 € – 28.900 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Gestión de Alojamientos Turísticos, Agencias de Viajes o Guía, Información y Asistencias Turísticas (convalida 60–90 ECTS)",
+            "rnec_url": "https://rnec.es/grado/turismo/"
+        },
+        {
+            "career_slug": "relaciones-laborales",
+            "career_name": "Relaciones Laborales y Recursos Humanos",
+            "branch": "Sociales",
+            "pau_cutoff_range": "5,000 – 8,900 / 14",
+            "siiu_affiliation_4yr_pct": "80,5 % afiliación (graduado social, asesorías laborales y dirección de RRHH)",
+            "siiu_avg_gross_salary_eur": "24.800 € – 30.600 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Administración y Finanzas (convalida entre 36 y 54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/relaciones-laborales/"
+        },
+        {
+            "career_slug": "ciencia-politica",
+            "career_name": "Ciencia Política y Gestión Pública",
+            "branch": "Sociales",
+            "pau_cutoff_range": "5,500 – 10,600 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "76,9 % afiliación + Administración General del Estado y CCAA (A1/A2)",
+            "siiu_avg_gross_salary_eur": "26.200 € – 33.400 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Administración y Finanzas o Asistencia a la Dirección",
+            "rnec_url": "https://rnec.es/grado/ciencia-politica/"
+        },
+        {
+            "career_slug": "ingenieria-informatica",
+            "career_name": "Ingeniería Informática",
+            "branch": "STEM",
+            "pau_cutoff_range": "8,200 – 12,450 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "93,1 % afiliación (pleno empleo técnico en software, cloud y arquitectura de sistemas)",
+            "siiu_avg_gross_salary_eur": "34.800 € – 43.200 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Desarrollo de Aplicaciones Multiplataforma (DAM), Desarrollo Web (DAW) y Administración de Sistemas (ASIR) — convalidan 36 a 66 ECTS",
+            "rnec_url": "https://rnec.es/grado/ingenieria-informatica/"
+        },
+        {
+            "career_slug": "inteligencia-artificial-datos",
+            "career_name": "Ciencia de Datos e Inteligencia Artificial",
+            "branch": "STEM",
+            "pau_cutoff_range": "10,800 – 13,150 / 14",
+            "siiu_affiliation_4yr_pct": "94,8 % afiliación (ingeniería de IA, machine learning y big data)",
+            "siiu_avg_gross_salary_eur": "36.500 € – 46.000 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS DAM, DAW o ASIR (+ Curso de Especialización en Inteligencia Artificial y Big Data)",
+            "rnec_url": "https://rnec.es/grado/inteligencia-artificial-datos/"
+        },
+        {
+            "career_slug": "ciberseguridad",
+            "career_name": "Ciberseguridad",
+            "branch": "STEM",
+            "pau_cutoff_range": "9,450 – 12,380 / 14",
+            "siiu_affiliation_4yr_pct": "95,6 % afiliación (SOC, pentesting, arquitectura Zero Trust, banca, defensa e INCIBE)",
+            "siiu_avg_gross_salary_eur": "35.600 € – 45.200 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS ASIR, DAM o DAW (+ Máster de FP en Ciberseguridad TI/OT, convalidando 30 a 54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/ciberseguridad/"
+        },
+        {
+            "career_slug": "videojuegos-animacion",
+            "career_name": "Diseño y Desarrollo de Videojuegos y Animación",
+            "branch": "STEM",
+            "pau_cutoff_range": "7,600 – 11,450 / 14",
+            "siiu_affiliation_4yr_pct": "83,5 % afiliación (estudios de videojuegos, VFX, gemelos digitales industriales y simulación XR)",
+            "siiu_avg_gross_salary_eur": "26.900 € – 35.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Animaciones 3D, Juegos y Entornos Interactivos o CFGS DAM (+ Especialización en Videojuegos y VR) — convalidan 36 a 60 ECTS",
+            "rnec_url": "https://rnec.es/grado/videojuegos-animacion/"
+        },
+        {
+            "career_slug": "ingenieria-aeroespacial",
+            "career_name": "Ingeniería Aeroespacial y Aeronáutica",
+            "branch": "STEM",
+            "pau_cutoff_range": "11,850 – 13,320 / 14",
+            "siiu_affiliation_4yr_pct": "93,5 % afiliación (Airbus, espacio, defensa, propulsión y navegación aérea)",
+            "siiu_avg_gross_salary_eur": "34.900 € – 42.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Mantenimiento Aeromecánico de Aviones con Motor de Turbina o Mecatrónica Industrial",
+            "rnec_url": "https://rnec.es/grado/ingenieria-aeroespacial/"
+        },
+        {
+            "career_slug": "telecomunicaciones",
+            "career_name": "Ingeniería de Telecomunicación",
+            "branch": "STEM",
+            "pau_cutoff_range": "7,500 – 11,900 / 14",
+            "siiu_affiliation_4yr_pct": "92,4 % afiliación (redes 5G/6G, satélites, microelectrónica, fotónica y cloud)",
+            "siiu_avg_gross_salary_eur": "34.100 € – 41.500 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Sistemas de Telecomunicaciones e Informáticos o Mantenimiento Electrónico (convalida 30 a 54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/telecomunicaciones/"
+        },
+        {
+            "career_slug": "ingenieria-industrial",
+            "career_name": "Ingeniería Industrial, Mecánica y Diseño Industrial",
+            "branch": "STEM",
+            "pau_cutoff_range": "6,800 – 12,600 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "91,8 % afiliación (energía, automoción, robótica, plantas industriales y operaciones)",
+            "siiu_avg_gross_salary_eur": "32.600 € – 39.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Mecatrónica Industrial, Programación de la Producción en Fabricación Mecánica o Automatización (convalida 30 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/ingenieria-industrial/"
+        },
+        {
+            "career_slug": "ingenieria-electrica-electronica",
+            "career_name": "Ingeniería Eléctrica y Electrónica Industrial",
+            "branch": "STEM",
+            "pau_cutoff_range": "5,800 – 11,450 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "92,9 % afiliación (redes eléctricas de alta tensión, renovables, semiconductores, PLC y robótica)",
+            "siiu_avg_gross_salary_eur": "32.900 € – 40.400 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Automatización y Robótica Industrial, Sistemas Electrotécnicos y Automatizados o Energías Renovables (convalidan 36 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/ingenieria-electrica-electronica/"
+        },
+        {
+            "career_slug": "ingenieria-quimica",
+            "career_name": "Ingeniería Química",
+            "branch": "STEM",
+            "pau_cutoff_range": "6,200 – 11,350 / 14",
+            "siiu_affiliation_4yr_pct": "89,7 % afiliación (hidrógeno verde, refino, petroquímica, farmacéutica, baterías y tratamiento de aguas)",
+            "siiu_avg_gross_salary_eur": "31.400 € – 38.900 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Química Industrial o Laboratorio de Análisis y de Control de Calidad (convalidan 30 a 54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/ingenieria-quimica/"
+        },
+        {
+            "career_slug": "ingenieria-civil",
+            "career_name": "Ingeniería Civil y Obras Públicas",
+            "branch": "STEM",
+            "pau_cutoff_range": "5,500 – 10,850 / 14",
+            "siiu_affiliation_4yr_pct": "90,8 % afiliación (infraestructuras ferroviarias, hidráulicas, puertos, estructuras y obra pública)",
+            "siiu_avg_gross_salary_eur": "31.200 € – 38.600 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Proyectos de Obra Civil o Proyectos de Edificación (convalidan 30 a 54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/ingenieria-civil/"
+        },
+        {
+            "career_slug": "arquitectura",
+            "career_name": "Arquitectura",
+            "branch": "STEM",
+            "pau_cutoff_range": "7,900 – 11,450 / 14",
+            "siiu_affiliation_4yr_pct": "82,7 % afiliación / estudio propio, urbanismo y dirección proyectual",
+            "siiu_avg_gross_salary_eur": "26.800 € – 33.500 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Proyectos de Edificación (convalida de 30 a 54 ECTS en Fundamentos de la Arquitectura)",
+            "rnec_url": "https://rnec.es/grado/arquitectura/"
+        },
+        {
+            "career_slug": "arquitectura-tecnica-edificacion",
+            "career_name": "Arquitectura Técnica y Edificación",
+            "branch": "STEM",
+            "pau_cutoff_range": "5,400 – 9,850 / 14",
+            "siiu_affiliation_4yr_pct": "91,2 % afiliación (dirección de ejecución de obra, BIM Manager, promotoras, tasación y PRL construcción)",
+            "siiu_avg_gross_salary_eur": "29.400 € – 36.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Proyectos de Edificación o Eficiencia Energética y Energía Solar Térmica (convalidan 36 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/arquitectura-tecnica-edificacion/"
+        },
+        {
+            "career_slug": "ingenieria-agricola-agronomica",
+            "career_name": "Ingeniería Agrícola y Agroalimentaria",
+            "branch": "STEM",
+            "pau_cutoff_range": "5,000 – 9,600 / 14",
+            "siiu_affiliation_4yr_pct": "88,4 % afiliación (industria agroalimentaria, agrotech, regadíos de precisión, bodegas y PAC)",
+            "siiu_avg_gross_salary_eur": "27.800 € – 34.900 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Paisajismo y Medio Rural, Procesos y Calidad en la Industria Alimentaria o Vitivinicultura (convalidan 30 a 54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/ingenieria-agricola-agronomica/"
+        },
+        {
+            "career_slug": "ingenieria-minas-energia",
+            "career_name": "Ingeniería de Minas y Energía",
+            "branch": "STEM",
+            "pau_cutoff_range": "5,200 – 10,900 / 14",
+            "siiu_affiliation_4yr_pct": "91,6 % afiliación (transición energética, materias primas críticas, túneles, explosivos y renovables)",
+            "siiu_avg_gross_salary_eur": "32.100 € – 39.600 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Energías Renovables, Centrales Eléctricas o Proyectos de Obra Civil",
+            "rnec_url": "https://rnec.es/grado/ingenieria-minas-energia/"
+        },
+        {
+            "career_slug": "ingenieria-forestal",
+            "career_name": "Ingeniería Forestal y del Medio Natural",
+            "branch": "STEM",
+            "pau_cutoff_range": "5,000 – 8,750 / 14",
+            "siiu_affiliation_4yr_pct": "84,9 % afiliación (prevención de incendios forestales, gestión cinegética/espacios naturales, biomasa y AAPP)",
+            "siiu_avg_gross_salary_eur": "26.500 € – 33.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Gestión Forestal y del Medio Natural o Educación y Control Ambiental (convalidan 36 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/ingenieria-forestal/"
+        },
+        {
+            "career_slug": "ingenieria-naval-marina-mercante",
+            "career_name": "Ingeniería Naval y Marina Mercante",
+            "branch": "STEM",
+            "pau_cutoff_range": "5,400 – 11,600 / 14",
+            "siiu_affiliation_4yr_pct": "93,8 % afiliación (astilleros Navantia, eólica marina offshore, navieras y capitanías marítimas)",
+            "siiu_avg_gross_salary_eur": "34.200 € – 44.500 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Transporte Marítimo y Pesca de Altura o Organización del Mantenimiento de Maquinaria de Buques",
+            "rnec_url": "https://rnec.es/grado/ingenieria-naval-marina-mercante/"
+        },
+        {
+            "career_slug": "ingenieria-geomatica-topografia",
+            "career_name": "Ingeniería en Geomática y Topografía",
+            "branch": "STEM",
+            "pau_cutoff_range": "5,000 – 8,600 / 14",
+            "siiu_affiliation_4yr_pct": "91,5 % afiliación (SIG/GIS, fotogrametría con drones, Catastro, IGN y grandes constructoras)",
+            "siiu_avg_gross_salary_eur": "29.200 € – 36.400 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Proyectos de Obra Civil o Desarrollo de Aplicaciones Multiplataforma (GIS)",
+            "rnec_url": "https://rnec.es/grado/ingenieria-geomatica-topografia/"
+        },
+        {
+            "career_slug": "biotecnologia",
+            "career_name": "Biotecnología",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "11,200 – 12,850 / 14",
+            "siiu_affiliation_4yr_pct": "83,9 % afiliación (industria biofarmacéutica, terapias génicas, agrobiotecnología e I+D)",
+            "siiu_avg_gross_salary_eur": "27.600 € – 34.200 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Laboratorio Clínico y Biomédico o Fabricación de Productos Farmacéuticos, Biotecnológicos y Afines",
+            "rnec_url": "https://rnec.es/grado/biotecnologia/"
+        },
+        {
+            "career_slug": "bioquimica",
+            "career_name": "Bioquímica y Biología Molecular",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "11,450 – 13,050 / 14",
+            "siiu_affiliation_4yr_pct": "83,2 % afiliación (centros CNIO/CSIC, diagnóstico molecular hospitalario, industria farma y QIR/BIR)",
+            "siiu_avg_gross_salary_eur": "27.400 € – 34.600 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Laboratorio Clínico y Biomédico o Anatomía Patológica y Citodiagnóstico",
+            "rnec_url": "https://rnec.es/grado/bioquimica/"
+        },
+        {
+            "career_slug": "biologia",
+            "career_name": "Biología",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "7,400 – 11,450 / 14",
+            "siiu_affiliation_4yr_pct": "77,8 % afiliación (laboratorios clínicos, reproducción asistida, biodiversidad, BIR y docencia A1)",
+            "siiu_avg_gross_salary_eur": "24.900 € – 31.500 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Laboratorio Clínico y Biomédico o Educación y Control Ambiental (convalidan 30 a 48 ECTS)",
+            "rnec_url": "https://rnec.es/grado/biologia/"
+        },
+        {
+            "career_slug": "quimica",
+            "career_name": "Química",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "6,500 – 11,200 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "84,5 % afiliación (control de calidad I+D, polímeros, materiales, farma, cosmética, QIR y docencia)",
+            "siiu_avg_gross_salary_eur": "27.200 € – 33.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Laboratorio de Análisis y de Control de Calidad o Química Industrial (convalidan 36 a 54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/quimica/"
+        },
+        {
+            "career_slug": "ciencias-ambientales",
+            "career_name": "Ciencias Ambientales",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "5,400 – 9,850 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "79,6 % afiliación (consultoría ESG, evaluación de impacto ambiental, huella de carbono, agua y PRL)",
+            "siiu_avg_gross_salary_eur": "25.100 € – 31.600 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Educación y Control Ambiental, Química y Salud Ambiental o Energías Renovables (convalidan 36 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/ciencias-ambientales/"
+        },
+        {
+            "career_slug": "ciencia-tecnologia-alimentos",
+            "career_name": "Ciencia y Tecnología de los Alimentos y Gastronomía",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "6,800 – 10,750 / 14",
+            "siiu_affiliation_4yr_pct": "86,4 % afiliación (calidad y seguridad alimentaria IFS/BRC, I+D alimentario, bodegas e inspección sanitaria)",
+            "siiu_avg_gross_salary_eur": "26.400 € – 33.200 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Procesos y Calidad en la Industria Alimentaria, Laboratorio de Análisis o Dietética y Dirección de Cocina",
+            "rnec_url": "https://rnec.es/grado/ciencia-tecnologia-alimentos/"
+        },
+        {
+            "career_slug": "geologia-ciencias-del-mar",
+            "career_name": "Geología y Ciencias del Mar",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "5,200 – 9,600 / 14",
+            "siiu_affiliation_4yr_pct": "80,4 % afiliación (geotecnia de obra civil, hidrogeología, recursos minerales, acuicultura y oceanografía)",
+            "siiu_avg_gross_salary_eur": "26.200 € – 33.400 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Educación y Control Ambiental o Transporte Marítimo y Pesca de Altura",
+            "rnec_url": "https://rnec.es/grado/geologia-ciencias-del-mar/"
+        },
+        {
+            "career_slug": "matematicas",
+            "career_name": "Matemáticas",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "10,800 – 13,550 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "93,4 % afiliación (banca cuantitativa, ciencia de datos, IA, criptografía, actuariales y docencia A1)",
+            "siiu_avg_gross_salary_eur": "34.600 € – 43.800 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Desarrollo de Aplicaciones Multiplataforma (DAM) o Desarrollo de Aplicaciones Web (DAW)",
+            "rnec_url": "https://rnec.es/grado/matematicas/"
+        },
+        {
+            "career_slug": "fisica",
+            "career_name": "Física",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "10,600 – 13,480 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "91,2 % afiliación (radiofísica hospitalaria RFIR, fotónica, computación cuántica, energía, banca y aeroespacial)",
+            "siiu_avg_gross_salary_eur": "33.100 € – 42.200 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Radioterapia y Dosimetría, Imagen para el Diagnóstico o Sistemas Electrotécnicos",
+            "rnec_url": "https://rnec.es/grado/fisica/"
+        },
+        {
+            "career_slug": "estadistica",
+            "career_name": "Estadística",
+            "branch": "Ciencias",
+            "pau_cutoff_range": "5,800 – 11,400 / 14",
+            "siiu_affiliation_4yr_pct": "92,6 % afiliación (bioestadística farma/CRO, ciencia de datos, riesgo bancario, seguros e INE)",
+            "siiu_avg_gross_salary_eur": "32.400 € – 40.900 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS DAM, DAW o Administración y Finanzas",
+            "rnec_url": "https://rnec.es/grado/estadistica/"
+        },
+        {
+            "career_slug": "magisterio-infantil",
+            "career_name": "Magisterio en Educación Infantil",
+            "branch": "Educación",
+            "pau_cutoff_range": "6,800 – 10,600 / 14 (+ PAP en CCAA)",
+            "siiu_affiliation_4yr_pct": "81,6 % afiliación (colegios públicos Cuerpo Maestros A2, escuelas 0–6, concertados y privados)",
+            "siiu_avg_gross_salary_eur": "28.400 € – 34.800 €/año bruto (Cuerpo de Maestros A2)",
+            "fp_superior_bridge": "CFGS Educación Infantil (TSEI) — convalida entre 48 y 90 ECTS directos (hasta año y medio de carrera)",
+            "rnec_url": "https://rnec.es/grado/magisterio-infantil/"
+        },
+        {
+            "career_slug": "magisterio-primaria",
+            "career_name": "Magisterio en Educación Primaria",
+            "branch": "Educación",
+            "pau_cutoff_range": "7,200 – 11,150 / 14 (+ PAP en CCAA)",
+            "siiu_affiliation_4yr_pct": "85,2 % afiliación (Cuerpo de Maestros A2 en las 17 CCAA y enseñanza concertada)",
+            "siiu_avg_gross_salary_eur": "28.400 € – 35.200 €/año bruto (Cuerpo de Maestros A2)",
+            "fp_superior_bridge": "CFGS Educación Infantil (TSEI), Enseñanza y Animación Sociodeportiva (TSEAS) o Integración Social (convalidan 30 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/magisterio-primaria/"
+        },
+        {
+            "career_slug": "pedagogia",
+            "career_name": "Pedagogía",
+            "branch": "Educación",
+            "pau_cutoff_range": "6,200 – 10,150 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "78,4 % afiliación (orientación educativa EOEP/IES, diseño instruccional e-learning y formación corporativa)",
+            "siiu_avg_gross_salary_eur": "25.200 € – 34.600 €/año bruto (SIIU / Orientación Educativa A1)",
+            "fp_superior_bridge": "CFGS Educación Infantil o Integración Social (convalidan 36 a 54 ECTS)",
+            "rnec_url": "https://rnec.es/grado/pedagogia/"
+        },
+        {
+            "career_slug": "educacion-social",
+            "career_name": "Educación Social",
+            "branch": "Educación",
+            "pau_cutoff_range": "6,100 – 9,950 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "78,9 % afiliación (menores, inclusión social, instituciones penitenciarias, igualdad y ayuntamientos)",
+            "siiu_avg_gross_salary_eur": "24.100 € – 30.800 €/año bruto (SIIU / Subgrupo A2 Administración Local y Autonómica)",
+            "fp_superior_bridge": "CFGS Integración Social, Animación Sociocultural y Turística o Promoción de Igualdad de Género (convalidan 42 a 66 ECTS)",
+            "rnec_url": "https://rnec.es/grado/educacion-social/"
+        },
+        {
+            "career_slug": "traduccion-interpretacion",
+            "career_name": "Traducción e Interpretación",
+            "branch": "Humanidades",
+            "pau_cutoff_range": "7,200 – 12,450 / 14",
+            "siiu_affiliation_4yr_pct": "79,3 % afiliación (localización de software/videojuegos, ingeniería lingüística IA, traducción jurada y UE/ONU)",
+            "siiu_avg_gross_salary_eur": "25.900 € – 35.200 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Asistencia a la Dirección o Comercio Internacional",
+            "rnec_url": "https://rnec.es/grado/traduccion-interpretacion/"
+        },
+        {
+            "career_slug": "filologia-estudios-ingleses",
+            "career_name": "Estudios Ingleses, Filología y Lenguas Modernas",
+            "branch": "Humanidades",
+            "pau_cutoff_range": "5,000 – 10,850 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "78,1 % afiliación (Cuerpo de Profesores de Secundaria y EOI A1, edición, ELE y tecnologías del lenguaje NLP)",
+            "siiu_avg_gross_salary_eur": "26.400 € – 35.800 €/año bruto (SIIU / Docencia Pública A1)",
+            "fp_superior_bridge": "CFGS Asistencia a la Dirección o Guía, Información y Asistencias Turísticas",
+            "rnec_url": "https://rnec.es/grado/filologia-estudios-ingleses/"
+        },
+        {
+            "career_slug": "periodismo",
+            "career_name": "Periodismo",
+            "branch": "Humanidades",
+            "pau_cutoff_range": "7,100 – 11,450 / 14",
+            "siiu_affiliation_4yr_pct": "76,4 % afiliación (medios digitales, gabinetes de comunicación institucional, verificación de datos y podcast)",
+            "siiu_avg_gross_salary_eur": "23.800 € – 29.900 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Realización de Proyectos Audiovisuales o Marketing y Publicidad (convalidan 30 a 48 ECTS)",
+            "rnec_url": "https://rnec.es/grado/periodismo/"
+        },
+        {
+            "career_slug": "comunicacion-audiovisual",
+            "career_name": "Comunicación Audiovisual",
+            "branch": "Humanidades",
+            "pau_cutoff_range": "7,400 – 11,850 / 14",
+            "siiu_affiliation_4yr_pct": "77,9 % afiliación (productoras OTT/cine/TV, postproducción, dirección de fotografía, sonido y streaming)",
+            "siiu_avg_gross_salary_eur": "24.100 € – 30.400 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Realización de Proyectos Audiovisuales, Sonido para Audiovisuales e Iluminación, Captación y Tratamiento de Imagen (convalidan 36 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/comunicacion-audiovisual/"
+        },
+        {
+            "career_slug": "diseno",
+            "career_name": "Diseño (Gráfico, Moda, Interiores y Producto)",
+            "branch": "Humanidades",
+            "pau_cutoff_range": "6,900 – 11,750 / 14",
+            "siiu_affiliation_4yr_pct": "81,5 % afiliación (UX/UI Product Design, estudios de interiorismo, industria textil/retail y dirección de arte)",
+            "siiu_avg_gross_salary_eur": "24.600 € – 32.500 €/año bruto (SIIU 4 años)",
+            "fp_superior_bridge": "CFGS Proyectos y Dirección de Obras de Decoración, Diseño y Edición de Publicaciones o Patronaje y Moda (convalidan 30 a 60 ECTS)",
+            "rnec_url": "https://rnec.es/grado/diseno/"
+        },
+        {
+            "career_slug": "bellas-artes",
+            "career_name": "Bellas Artes y Conservación-Restauración",
+            "branch": "Humanidades",
+            "pau_cutoff_range": "5,800 – 10,650 / 14",
+            "siiu_affiliation_4yr_pct": "72,8 % afiliación (docencia Secundaria Dibujo A1, ilustración digital, concept art, museografía y restauración)",
+            "siiu_avg_gross_salary_eur": "23.900 € – 34.500 €/año bruto (SIIU / Profesorado Secundaria y Escuelas de Arte A1)",
+            "fp_superior_bridge": "CFGS Animaciones 3D, Juegos y Entornos Interactivos o Ilustración (Artes Plásticas y Diseño)",
+            "rnec_url": "https://rnec.es/grado/bellas-artes/"
+        },
+        {
+            "career_slug": "geografia-ordenacion-territorio",
+            "career_name": "Geografía y Ordenación del Territorio",
+            "branch": "Humanidades",
+            "pau_cutoff_range": "5,000 – 8,200 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "79,4 % afiliación (analistas GIS/teledetección, urbanismo, climatología, emergencias 112 y docencia A1)",
+            "siiu_avg_gross_salary_eur": "25.800 € – 35.400 €/año bruto (SIIU / Docencia Geografía e Historia A1)",
+            "fp_superior_bridge": "CFGS Educación y Control Ambiental o Gestión Forestal y del Medio Natural",
+            "rnec_url": "https://rnec.es/grado/geografia-ordenacion-territorio/"
+        },
+        {
+            "career_slug": "historia-humanidades",
+            "career_name": "Historia, Historia del Arte, Filosofía y Humanidades",
+            "branch": "Humanidades",
+            "pau_cutoff_range": "5,000 – 8,900 / 14 (UNED 5,000)",
+            "siiu_affiliation_4yr_pct": "73,8 % afiliación (Cuerpo de Profesores de Secundaria Geografía e Historia / Filosofía A1, archivos, museos y patrimonio)",
+            "siiu_avg_gross_salary_eur": "26.400 € – 36.200 €/año bruto (SIIU / Profesorado Secundaria A1)",
+            "fp_superior_bridge": "CFGS Guía, Información y Asistencias Turísticas",
+            "rnec_url": "https://rnec.es/grado/historia-humanidades/"
+        }
+    ]
+}
