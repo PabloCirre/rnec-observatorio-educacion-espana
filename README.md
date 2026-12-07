@@ -3,6 +3,7 @@
 [![Licencia Datos: CC BY 4.0](https://img.shields.io/badge/Datos_Abiertos-CC_BY_4.0-0f172a)](https://rnec.es/datos-abiertos/)
 [![OpenAPI 3.1](https://img.shields.io/badge/API_REST-OpenAPI_3.1-1d4ed8)](https://rnec.es/openapi.json)
 [![Censo RUCT](https://img.shields.io/badge/RUCT_SQLite-17.273_T%C3%ADtulos-047857)](https://rnec.es/ruct-aneca/)
+[![MCP Server v1.0.0](https://img.shields.io/badge/MCP_Server-%40rnec--es%2Fmcp--educacion--espana-7c3aed)](packages/mcp-educacion-espana/)
 
 Repositorio oficial de **Datos Abiertos (`CC BY 4.0`)** y especificación **OpenAPI 3.1** elaborado por la Dirección Académica de **[RNEC · Red Nacional de Estudios y Cursos (`https://rnec.es/`)](https://rnec.es/)** a partir de registros públicos primarios del Estado español conforme a la **Ley 37/2007 sobre Reutilización de la Información del Sector Público (RISP)**:
 
@@ -25,6 +26,8 @@ Repositorio oficial de **Datos Abiertos (`CC BY 4.0`)** y especificación **Open
 | **Kit Municipal de Juventud y Red SIJ** | [Kit para Concejalías de Juventud y Ayuntamientos (`Red SIJ`)](https://rnec.es/kit-juventud-ayuntamientos/) | Alertas de plazos becas/PAU/FP exportables en `.ics` por Comunidad Autónoma |
 | **Radar Matinal de Disposiciones Educativas BOE** | [Actualidad Normativa y Radar Diario del BOE en Educación](https://rnec.es/actualidad-boe/) | Monitorización diaria de becas, homologaciones, currículo y oposiciones |
 | **Sala de Prensa y Estudios Comparativos** | [Sala de Prensa y Dosieres Estadísticos del Observatorio RNEC](https://rnec.es/sala-de-prensa/) | Notas metodológicas regionales por CCAA para periodistas e investigadores |
+| **Observatorio PAU / Selectividad 2027 por Materia** | [Estructura Competencial y Ponderaciones PAU por Asignatura (`RD 534/2024`)](https://rnec.es/pau/) | 25 materias oficiales LOMLOE (ej. [Matemáticas II](https://rnec.es/pau/matematicas-ii/)), penalización ortográfica y simulador sobre 14 |
+| **Catálogo Oficial Certificados Profesionales SEPE** | [Certificados Profesionales Oficiales SEPE (Grados C · `LO 3/2022`)](https://rnec.es/certificado-profesional/) | Pasarela módulo a módulo hacia TodoFP (ej. [SSCE0110 Docencia FPE](https://rnec.es/certificado-profesional/ssce0110-docencia-formacion-profesional-empleo/)) |
 
 ---
 
@@ -56,6 +59,30 @@ curl -s "https://rnec.es/wp-json/rnec/v1/census"
 
 # 3. Descargar catálogo consolidado JSON-LD / DCAT de los 6 datasets abiertos
 curl -s "https://rnec.es/wp-json/rnec/v1/open-data"
+```
+
+---
+
+## Servidor Oficial Model Context Protocol (`@rnec-es/mcp-educacion-espana` `v1.0.0`)
+
+El paquete oficial [`packages/mcp-educacion-espana/`](packages/mcp-educacion-espana/) implementa el estándar **Model Context Protocol (`2025-03-26` / `2024-11-05`, JSON-RPC 2.0 sobre `stdio`, Node.js `>= 20`, `0` dependencias externas)** conectando **Claude Desktop**, **Cursor**, **Windsurf** y **Google Antigravity** con el motor SQLite y normativo en vivo de [`https://rnec.es/`](https://rnec.es/):
+
+1. **`verificar_titulo_ruct`** — Verifica en tiempo real cualquiera de los **17.273 títulos oficiales RUCT** (Grado `250XXXX`, Máster Oficial `431XXXX`, Doctorado `560XXXX` y 91 universidades), distinguiendo estado `ACTIVA` / `EXTINGUIDA` frente a títulos propios ([`rnec.es/ruct-aneca/`](https://rnec.es/ruct-aneca/)).
+2. **`calcular_nota_pau_evau`** — Calcula con exactitud legal (`RD 534/2024`) la nota de admisión sobre **14,000 puntos** (Bachillerato + PAU o FP Superior) y cruza notas de corte, ponderaciones `0,2 / 0,1`, tasas ECTS y salarios SIIU ([`rnec.es/calculadora-nota-de-corte-pau-evau/`](https://rnec.es/calculadora-nota-de-corte-pau-evau/)).
+3. **`simular_beca_mec`** — Evalúa los **Umbrales 1, 2 y 3 del BOE** (1 a 8 miembros) y calcula cuantía fija de renta (`1.700 €`), residencia (`2.700 €`), excelencia y alerta del euro extra ([`rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/`](https://rnec.es/beca-mec-umbrales-renta-requisitos-cuantias-calculadora/)).
+4. **`buscar_estudios_y_herramientas_rnec`** — Consulta el índice académico global (universidades, grados, dobles grados, másteres, ciclos TodoFP, [asignaturas PAU](https://rnec.es/pau/) y [Certificados Profesionales SEPE](https://rnec.es/certificado-profesional/)).
+5. **`consultar_estadisticas_censo_rnec`** — Extrae resúmenes estadísticos SQLite (`/wp-json/rnec/v1/census`) y enlaces `CSV`/`JSON` de los 6 datasets abiertos `CC BY 4.0` ([`rnec.es/datos-abiertos/`](https://rnec.es/datos-abiertos/)).
+6. **`obtener_recursos_orientacion_ies`** — Devuelve los widgets `Zero-Cookies / Zero-Ads` para los 4.105 IES y Red SIJ, pósteres DIN A3 en PDF y convocatorias BOE ([`rnec.es/kit-orientadores-ies/`](https://rnec.es/kit-orientadores-ies/)).
+
+```json
+{
+  "mcpServers": {
+    "rnec-educacion-espana": {
+      "command": "npx",
+      "args": ["-y", "@rnec-es/mcp-educacion-espana"]
+    }
+  }
+}
 ```
 
 ---

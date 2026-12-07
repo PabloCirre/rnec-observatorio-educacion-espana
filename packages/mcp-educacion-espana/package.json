@@ -1,0 +1,55 @@
+{
+  "name": "@rnec-es/mcp-educacion-espana",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for Spanish Higher Education, RUCT/ANECA 17,273 official degrees/masters/doctorates verification, PAU/EvAU 14-point cutoff calculation (RD 534/2024), BOE Beca MEC income simulator, TodoFP/SEPE pathways, and Zero-Cookie IES counseling widgets powered by RNEC.es Open Data (CC BY 4.0).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://rnec.es/datos-abiertos/",
+  "author": {
+    "name": "Pablo Cirre Gómez · Dirección Académica RNEC.es",
+    "url": "https://rnec.es/pablo-cirre-gomez/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PabloCirre/rnec-observatorio-educacion-espana.git",
+    "directory": "packages/mcp-educacion-espana"
+  },
+  "bin": {
+    "mcp-educacion-espana": "./bin/mcp-educacion-espana.mjs"
+  },
+  "main": "./src/server.mjs",
+  "exports": {
+    ".": "./src/server.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/mcp-educacion-espana.mjs",
+    "test": "node ./test/smoke.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ruct",
+    "aneca",
+    "educacion-espana",
+    "universidades-espana",
+    "pau",
+    "evau",
+    "selectividad",
+    "notas-de-corte",
+    "beca-mec",
+    "boe",
+    "fp",
+    "todofp",
+    "sepe",
+    "rnec"
+  ]
+}
